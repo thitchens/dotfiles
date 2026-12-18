@@ -7,7 +7,7 @@ return {
         require("nvim-treesitter").setup()
 
         require("nvim-treesitter").install({
-            "c", "lua", "vim", "vimdoc", "query", "terraform", "go", "rust", "yaml",
+            "c", "lua", "vim", "vimdoc", "query", "terraform", "go", "rust", "yaml", "markdown", "markdown_inline"
         })
     end,
 }
